@@ -1,0 +1,6 @@
+{
+  "name": "The Last-Minute Life Saver",
+  "description": "An empathetic, highly supportive AI companion to salvage deadlines, assignments, and commitments with hyper-focused survival blueprints, integrated Pomodoro sessions, and calming breath-by-breath guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
